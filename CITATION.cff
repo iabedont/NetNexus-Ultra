@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "NetNexus Ultra: Comprehensive Network, Billing and User Management System"
+message: "If you use this project in your academic work, please cite it as below."
+type: software
+authors:
+  - family-names: "Bedón Torres"
+    given-names: "Iván Andrés"
+    email: iabedont@utn.edu.ec
+    affiliation: "Universidad Técnica del Norte"
+repository-code: "https://github.com/iabedont/NetNexus-Ultra"
+url: "https://github.com/iabedont/NetNexus-Ultra"
+abstract: >
+  An integrated enterprise desktop management system developed in Java with relational
+  SQL persistence for telecommunications and ISP operations. Features customer profiling,
+  network access management, automated billing, payment processing, and service quality ratings.
+keywords:
+  - Java
+  - Telecommunications
+  - ISP Management
+  - Billing System
+  - Relational Database
+  - SQL
+license: Apache-2.0
+version: 2.0.0
+date-released: 2026-11-27
+preferred-citation:
+  type: software
+  authors:
+    - family-names: "Bedón Torres"
+      given-names: "Iván Andrés"
+      email: iabedont@utn.edu.ec
+      affiliation: "Universidad Técnica del Norte"
+  title: "NetNexus Ultra: Comprehensive Network, Billing and User Management System"
+  year: 2026
+  publisher:
+    name: "GitHub"
+  url: "https://github.com/iabedont/NetNexus-Ultra"
